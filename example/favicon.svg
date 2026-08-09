@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="laravel-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f43f5e" />
+      <stop offset="100%" stop-color="#be123c" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="2" stdDeviation="2" flood-color="#000" flood-opacity="0.25"/>
+    </filter>
+  </defs>
+  <!-- Background Squircle -->
+  <rect x="4" y="4" width="56" height="56" rx="16" fill="url(#laravel-grad)"/>
+  
+  <!-- Stylized 'L' for Laravel Handbook -->
+  <path d="M 24 18 C 22.343 18 21 19.343 21 21 L 21 41 C 21 42.657 22.343 44 24 44 L 40 44 C 41.657 44 43 42.657 43 41 C 43 39.343 41.657 38 40 38 L 27 38 L 27 21 C 27 19.343 25.657 18 24 18 Z" fill="#ffffff" filter="url(#shadow)"/>
+  
+  <!-- Bookmark ribbon accent -->
+  <path d="M 33 18 L 33 29 L 36.5 26.5 L 40 29 L 40 18 Z" fill="#ffe4e6"/>
+</svg>
