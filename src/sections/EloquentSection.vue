@@ -2,17 +2,17 @@
 import CodeBlock from '@/components/CodeBlock.vue'
 import InfoBox from '@/components/InfoBox.vue'
 import DoDontBox from '@/components/DoDontBox.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
 </script>
 
 <template>
   <section class="content-section mb-20 pb-16">
-    <div class="flex items-center space-x-3 mb-8">
-      <div class="w-10 h-10 rounded-xl bg-sky-600 text-white font-bold flex items-center justify-center text-lg shadow-sm shadow-sky-600/30">17</div>
-      <div>
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900">Eloquent Lanjutan (Scopes, Accessors, Casting)</h2>
-        <p class="text-sm text-slate-500">Menulis Model Eloquent yang bersih, reusable, dan kuat untuk query kompleks</p>
-      </div>
-    </div>
+    <SectionHeader
+      number="17"
+      title="Eloquent Lanjutan (Scopes, Accessors, Casting)"
+      description="Menulis Model Eloquent yang bersih, reusable, dan kuat untuk query kompleks"
+      bg-class="bg-sky-600 shadow-sky-600/30"
+    />
 
     <InfoBox tone="sky600">
       <template #label>⚡ Kapan Menggunakan Eloquent Lanjutan?</template>

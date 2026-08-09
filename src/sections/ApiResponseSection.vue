@@ -2,17 +2,17 @@
 import CodeBlock from '@/components/CodeBlock.vue'
 import InfoBox from '@/components/InfoBox.vue'
 import DoDontBox from '@/components/DoDontBox.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
 </script>
 
 <template>
   <section class="content-section mb-20 pb-16">
-    <div class="flex items-center space-x-3 mb-8">
-      <div class="w-10 h-10 rounded-xl bg-fuchsia-600 text-white font-bold flex items-center justify-center text-lg shadow-sm shadow-fuchsia-600/30">13</div>
-      <div>
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900">API Response &amp; Eloquent Resources</h2>
-        <p class="text-sm text-slate-500">Transformasi data Eloquent via API Resources &amp; standardisasi format JSON Envelope</p>
-      </div>
-    </div>
+    <SectionHeader
+      number="13"
+      title="API Response &amp; Eloquent Resources"
+      description="Transformasi data Eloquent via API Resources &amp; standardisasi format JSON Envelope"
+      bg-class="bg-fuchsia-600 shadow-fuchsia-600/30"
+    />
 
     <InfoBox tone="fuchsia">
       <template #label>⚡ Mengapa Membutuhkan API Resource &amp; Response Envelope?</template>

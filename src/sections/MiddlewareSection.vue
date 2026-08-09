@@ -2,17 +2,17 @@
 import CodeBlock from '@/components/CodeBlock.vue'
 import InfoBox from '@/components/InfoBox.vue'
 import DoDontBox from '@/components/DoDontBox.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
 </script>
 
 <template>
   <section class="content-section mb-20 pb-16">
-    <div class="flex items-center space-x-3 mb-8">
-      <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white font-bold flex items-center justify-center text-lg shadow-sm shadow-emerald-600/30">16</div>
-      <div>
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900">Laravel HTTP Middleware</h2>
-        <p class="text-sm text-slate-500">Penyaringan HTTP Request, Otorisasi, Sebelum/Sesudah Controller, &amp; Pendaftaran Laravel 11 vs 10</p>
-      </div>
-    </div>
+    <SectionHeader
+      number="16"
+      title="Laravel HTTP Middleware"
+      description="Penyaringan HTTP Request, Otorisasi, Sebelum/Sesudah Controller, &amp; Pendaftaran Laravel 11 vs 10"
+      bg-class="bg-emerald-600 shadow-emerald-600/30"
+    />
 
     <InfoBox tone="emerald">
       <template #label>⚡ Apa Fungsi Utama HTTP Middleware?</template>

@@ -2,17 +2,17 @@
 import CodeBlock from '@/components/CodeBlock.vue'
 import InfoBox from '@/components/InfoBox.vue'
 import DoDontBox from '@/components/DoDontBox.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
 </script>
 
 <template>
   <section class="content-section mb-20 pb-16">
-    <div class="flex items-center space-x-3 mb-8">
-      <div class="w-10 h-10 rounded-xl bg-orange-600 text-white font-bold flex items-center justify-center text-lg shadow-sm shadow-orange-600/30">18</div>
-      <div>
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900">File Upload &amp; Storage</h2>
-        <p class="text-sm text-slate-500">Menangani upload berkas, validasi, dan abstraksi penyimpanan aman</p>
-      </div>
-    </div>
+    <SectionHeader
+      number="18"
+      title="File Upload &amp; Storage"
+      description="Menangani upload berkas, validasi, dan abstraksi penyimpanan aman"
+      bg-class="bg-orange-600 shadow-orange-600/30"
+    />
 
     <InfoBox tone="orange600">
       <template #label>⚡ Kapan Menggunakan Storage?</template>

@@ -2,17 +2,17 @@
 import CodeBlock from '@/components/CodeBlock.vue'
 import InfoBox from '@/components/InfoBox.vue'
 import DoDontBox from '@/components/DoDontBox.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
 </script>
 
 <template>
   <section class="content-section mb-20 pb-16">
-    <div class="flex items-center space-x-3 mb-8">
-      <div class="w-10 h-10 rounded-xl bg-red-600 text-white font-bold flex items-center justify-center text-lg shadow-sm shadow-red-600/30">14</div>
-      <div>
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900">DB Transactions &amp; Race Condition Handling</h2>
-        <p class="text-sm text-slate-500">Integritas data multi-query (ACID) &amp; pencegahan konflik konkurensi (Locking)</p>
-      </div>
-    </div>
+    <SectionHeader
+      number="14"
+      title="DB Transactions &amp; Race Condition Handling"
+      description="Integritas data multi-query (ACID) &amp; pencegahan konflik konkurensi (Locking)"
+      bg-class="bg-red-600 shadow-red-600/30"
+    />
 
     <InfoBox tone="red">
       <template #label>⚡ Mengapa Membutuhkan DB Transaction &amp; Pessimistic Locking?</template>

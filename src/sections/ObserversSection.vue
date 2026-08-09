@@ -2,17 +2,17 @@
 import CodeBlock from '@/components/CodeBlock.vue'
 import InfoBox from '@/components/InfoBox.vue'
 import DoDontBox from '@/components/DoDontBox.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
 </script>
 
 <template>
   <section class="content-section mb-20 pb-16">
-    <div class="flex items-center space-x-3 mb-8">
-      <div class="w-10 h-10 rounded-xl bg-sky-500 text-white font-bold flex items-center justify-center text-lg shadow-sm shadow-sky-500/30">9</div>
-      <div>
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900">Laravel Model Observers</h2>
-        <p class="text-sm text-slate-500">Mendengarkan dan merespon event siklus hidup (<em>lifecycle</em>) Eloquent Model secara terpusat</p>
-      </div>
-    </div>
+    <SectionHeader
+      number="9"
+      title="Laravel Model Observers"
+      description="Mendengarkan dan merespon event siklus hidup (lifecycle) Eloquent Model secara terpusat"
+      bg-class="bg-sky-500 shadow-sky-500/30"
+    />
 
     <InfoBox tone="sky">
       <template #label>⚡ Kapan Menggunakan Observers?</template>

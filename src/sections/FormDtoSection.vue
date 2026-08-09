@@ -2,17 +2,17 @@
 import CodeBlock from '@/components/CodeBlock.vue'
 import InfoBox from '@/components/InfoBox.vue'
 import DoDontBox from '@/components/DoDontBox.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
 </script>
 
 <template>
   <section class="content-section mb-20 pb-16">
-    <div class="flex items-center space-x-3 mb-8">
-      <div class="w-10 h-10 rounded-xl bg-blue-600 text-white font-bold flex items-center justify-center text-lg shadow-sm shadow-blue-600/30">12</div>
-      <div>
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900">Form Request &amp; Data Transfer Object (DTO)</h2>
-        <p class="text-sm text-slate-500">Validasi input HTTP terpisah &amp; enkapsulasi data aman dengan DTO strongly-typed</p>
-      </div>
-    </div>
+    <SectionHeader
+      number="12"
+      title="Form Request &amp; Data Transfer Object (DTO)"
+      description="Validasi input HTTP terpisah &amp; enkapsulasi data aman dengan DTO strongly-typed"
+      bg-class="bg-blue-600 shadow-blue-600/30"
+    />
 
     <InfoBox tone="blue">
       <template #label>⚡ Mengapa Kombinasi Form Request &amp; DTO Sangat Penting?</template>
