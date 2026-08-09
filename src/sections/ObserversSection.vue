@@ -29,9 +29,7 @@ import SectionHeader from '@/components/SectionHeader.vue'
               Laravel menyediakan perintah bawaan untuk menggenerate kelas Observer beserta method event utamanya:
             </p>
           </div>
-          <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 font-mono text-xs text-slate-700">
-            php artisan make:observer UserObserver --model=User
-          </div>
+          <CodeBlock>php artisan make:observer UserObserver --model=User</CodeBlock>
         </div>
         <div class="bg-white p-5 rounded-2xl border border-slate-200 flex flex-col justify-between">
           <div>

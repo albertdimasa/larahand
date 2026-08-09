@@ -4,6 +4,7 @@ import AppHeader from '@/components/layout/AppHeader.vue'
 import AppSidebar from '@/components/layout/AppSidebar.vue'
 import AppMobileSidebar from '@/components/layout/AppMobileSidebar.vue'
 import AppFooter from '@/components/layout/AppFooter.vue'
+import SectionFooter from '@/components/SectionFooter.vue'
 import OverviewSection from '@/sections/OverviewSection.vue'
 import ActionsSection from '@/sections/ActionsSection.vue'
 import TraitsSection from '@/sections/TraitsSection.vue'
@@ -60,6 +61,8 @@ const { activeSection } = useHandbook()
       <ErrorSection v-show="activeSection === 'error-main'" />
       <NotifSection v-show="activeSection === 'notif-main'" />
       <EnumSection v-show="activeSection === 'enum-main'" />
+
+      <SectionFooter v-if="activeSection !== 'overview'" />
     </main>
   </div>
 

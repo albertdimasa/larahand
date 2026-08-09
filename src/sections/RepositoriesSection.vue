@@ -32,10 +32,8 @@ import SectionHeader from '@/components/SectionHeader.vue'
               Laravel tidak menyediakan perintah <code class="font-mono">make:repository</code> bawaan. Anda dapat membuat interface dan kelas repositori secara manual di folder <code class="font-mono">app/Repositories/</code>.
             </p>
           </div>
-          <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 font-mono text-xs text-slate-700">
-            <span class="text-slate-400"># Contoh pembuatan manual</span><br>
-            touch app/Repositories/UserRepository.php
-          </div>
+          <CodeBlock><span class="text-slate-500"># Contoh pembuatan manual</span>
+touch app/Repositories/UserRepository.php</CodeBlock>
         </div>
         <CodeBlock title="Directory Structure">app/
 ├── Interfaces/

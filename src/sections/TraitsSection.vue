@@ -32,10 +32,8 @@ import SectionHeader from '@/components/SectionHeader.vue'
               Anda dapat membuat trait secara manual di direktori <code class="font-mono">app/Traits/</code> dengan deklarasi keyword <code class="font-mono text-indigo-600">trait NamaTrait</code>.
             </p>
           </div>
-          <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 font-mono text-xs text-slate-700">
-            <span class="text-slate-400"># Contoh pembuatan manual</span><br>
-            touch app/Traits/LogsActivity.php
-          </div>
+          <CodeBlock><span class="text-slate-500"># Contoh pembuatan manual</span>
+touch app/Traits/LogsActivity.php</CodeBlock>
         </div>
         <CodeBlock title="Directory Structure">app/
 ├── Traits/

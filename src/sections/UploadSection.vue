@@ -29,9 +29,7 @@ import SectionHeader from '@/components/SectionHeader.vue'
               <code class="font-mono">public</code> (disimpan di <code class="font-mono">storage/app/public</code> dan ditautkan ke <code class="font-mono">public/storage</code>), <code class="font-mono">local</code> (privat), dan <code class="font-mono">s3</code> (Amazon S3).
             </p>
           </div>
-          <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 font-mono text-xs text-slate-700">
-            php artisan storage:link
-          </div>
+          <CodeBlock>php artisan storage:link</CodeBlock>
         </div>
         <CodeBlock title="Storage Structure">storage/
 ├── app/

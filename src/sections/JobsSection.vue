@@ -25,19 +25,13 @@ import SectionHeader from '@/components/SectionHeader.vue'
         <div class="bg-white p-5 rounded-2xl border border-slate-200 flex flex-col justify-between shadow-sm">
           <div>
             <h4 class="font-bold text-slate-900 text-xs uppercase tracking-wider mb-3">🛠️ Perintah Artisan Management Queue</h4>
-            <div class="space-y-2.5 text-xs font-mono">
-              <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
-                <span class="text-slate-400 font-sans block text-[11px] mb-0.5">Membuat Kelas Job Baru:</span>
-                <code class="text-violet-700 font-bold">php artisan make:job ExportReportJob</code>
-              </div>
-              <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
-                <span class="text-slate-400 font-sans block text-[11px] mb-0.5">Menjalankan Worker Antrean:</span>
-                <code class="text-violet-700 font-bold">php artisan queue:work --tries=3</code>
-              </div>
-              <div class="p-3 bg-slate-50 rounded-xl border border-slate-100">
-                <span class="text-slate-400 font-sans block text-[11px] mb-0.5">Coba Ulang Semua Job Gagal:</span>
-                <code class="text-violet-700 font-bold">php artisan queue:retry all</code>
-              </div>
+            <div class="space-y-3">
+              <CodeBlock><span class="text-slate-500 font-sans block text-[11px] mb-1"># Membuat Kelas Job Baru:</span>
+php artisan make:job ExportReportJob</CodeBlock>
+              <CodeBlock><span class="text-slate-500 font-sans block text-[11px] mb-1"># Menjalankan Worker Antrean:</span>
+php artisan queue:work --tries=3</CodeBlock>
+              <CodeBlock><span class="text-slate-500 font-sans block text-[11px] mb-1"># Coba Ulang Semua Job Gagal:</span>
+php artisan queue:retry all</CodeBlock>
             </div>
           </div>
           <div class="p-3.5 bg-violet-50/80 rounded-xl border border-violet-100 text-xs text-violet-900 mt-4">

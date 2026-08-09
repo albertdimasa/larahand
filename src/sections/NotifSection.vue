@@ -83,9 +83,7 @@ class UserWelcome extends Notification
               Implementasikan <code class="font-mono">ShouldQueue</code> agar email tidak menghambat respons HTTP. Atau gunakan trait <code class="font-mono">Queueable</code> pada Mailable dan kirim lewat queue worker.
             </p>
           </div>
-          <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 font-mono text-xs text-slate-700">
-            Mail::to($user)-&gt;queue(new WelcomeMail($user));
-          </div>
+          <CodeBlock>Mail::to($user)-&gt;queue(new WelcomeMail($user));</CodeBlock>
         </div>
         <CodeBlock title="Send">use App\Mail\WelcomeMail;
 use App\Notifications\UserWelcome;

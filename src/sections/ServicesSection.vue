@@ -32,10 +32,8 @@ import SectionHeader from '@/components/SectionHeader.vue'
               Laravel tidak memiliki perintah <code class="font-mono">make:service</code> bawaan secara default, namun Anda dapat membuatnya secara manual di folder <code class="font-mono">app/Services/</code>.
             </p>
           </div>
-          <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 font-mono text-xs text-slate-700">
-            <span class="text-slate-400"># Contoh pembuatan manual</span><br>
-            touch app/Services/MidtransPaymentService.php
-          </div>
+          <CodeBlock><span class="text-slate-500"># Contoh pembuatan manual</span>
+touch app/Services/MidtransPaymentService.php</CodeBlock>
         </div>
         <CodeBlock title="Directory Structure">app/
 ├── Services/

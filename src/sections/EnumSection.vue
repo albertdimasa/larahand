@@ -29,9 +29,7 @@ import SectionHeader from '@/components/SectionHeader.vue'
               Sejak Laravel 9.16+, enum dapat dibuat dengan perintah bawaan yang menghasilkan file <code class="font-mono">app/Enums/PostStatus.php</code>.
             </p>
           </div>
-          <div class="p-3 bg-slate-50 rounded-xl border border-slate-100 font-mono text-xs text-slate-700">
-            php artisan make:enum PostStatus
-          </div>
+          <CodeBlock>php artisan make:enum PostStatus</CodeBlock>
         </div>
         <CodeBlock title="Directory Structure">app/
 ├── Enums/
