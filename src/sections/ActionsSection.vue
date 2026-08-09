@@ -2,17 +2,17 @@
 import CodeBlock from '@/components/CodeBlock.vue'
 import InfoBox from '@/components/InfoBox.vue'
 import DoDontBox from '@/components/DoDontBox.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
 </script>
 
 <template>
   <section class="content-section mb-20 pb-16">
-    <div class="flex items-center space-x-3 mb-8">
-      <div class="w-10 h-10 rounded-xl bg-rose-500 text-white font-bold flex items-center justify-center text-lg shadow-sm shadow-rose-500/30">1</div>
-      <div>
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900">Laravel Actions (Single-Action Classes)</h2>
-        <p class="text-sm text-slate-500">Pola arsitektur untuk memisahkan logika bisnis tunggal dari Controller</p>
-      </div>
-    </div>
+    <SectionHeader
+      number="1"
+      title="Laravel Actions (Single-Action Classes)"
+      description="Pola arsitektur untuk memisahkan logika bisnis tunggal dari Controller"
+      bg-class="bg-rose-500 shadow-rose-500/30"
+    />
 
     <InfoBox tone="rose">
       <template #label>⚡ Kapan Menggunakan Actions?</template>

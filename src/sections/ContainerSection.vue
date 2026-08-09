@@ -2,17 +2,17 @@
 import CodeBlock from '@/components/CodeBlock.vue'
 import InfoBox from '@/components/InfoBox.vue'
 import DoDontBox from '@/components/DoDontBox.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
 </script>
 
 <template>
   <section class="content-section mb-20 pb-16">
-    <div class="flex items-center space-x-3 mb-8">
-      <div class="w-10 h-10 rounded-xl bg-emerald-600 text-white font-bold flex items-center justify-center text-lg shadow-sm shadow-emerald-600/30">3</div>
-      <div>
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900">Laravel Service Container</h2>
-        <p class="text-sm text-slate-500">Pusat manajemen ketergantungan kelas dan instansiasi objek otomatis di Laravel</p>
-      </div>
-    </div>
+    <SectionHeader
+      number="3"
+      title="Laravel Service Container"
+      description="Pusat manajemen ketergantungan kelas dan instansiasi objek otomatis di Laravel"
+      bg-class="bg-emerald-600 shadow-emerald-600/30"
+    />
 
     <InfoBox tone="emerald">
       <template #label>⚡ Konsep Inti Service Container</template>

@@ -2,17 +2,17 @@
 import CodeBlock from '@/components/CodeBlock.vue'
 import InfoBox from '@/components/InfoBox.vue'
 import DoDontBox from '@/components/DoDontBox.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
 </script>
 
 <template>
   <section class="content-section mb-20 pb-16">
-    <div class="flex items-center space-x-3 mb-8">
-      <div class="w-10 h-10 rounded-xl bg-amber-600 text-white font-bold flex items-center justify-center text-lg shadow-sm shadow-amber-600/30">4</div>
-      <div>
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900">Laravel Dependency Injection (DI)</h2>
-        <p class="text-sm text-slate-500">Teknik menyuntikkan dependensi secara otomatis ke dalam constructor atau method</p>
-      </div>
-    </div>
+    <SectionHeader
+      number="4"
+      title="Laravel Dependency Injection (DI)"
+      description="Teknik menyuntikkan dependensi secara otomatis ke dalam constructor atau method"
+      bg-class="bg-amber-600 shadow-amber-600/30"
+    />
 
     <InfoBox tone="amber">
       <template #label>⚡ Konsep Inti Dependency Injection</template>

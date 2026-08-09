@@ -2,17 +2,17 @@
 import CodeBlock from '@/components/CodeBlock.vue'
 import InfoBox from '@/components/InfoBox.vue'
 import DoDontBox from '@/components/DoDontBox.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
 </script>
 
 <template>
   <section class="content-section mb-20 pb-16">
-    <div class="flex items-center space-x-3 mb-8">
-      <div class="w-10 h-10 rounded-xl bg-teal-600 text-white font-bold flex items-center justify-center text-lg shadow-sm shadow-teal-600/30">6</div>
-      <div>
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900">Laravel Repositories Layer</h2>
-        <p class="text-sm text-slate-500">Abstraksi akses data untuk memisahkan query Eloquent dari Controller &amp; Service</p>
-      </div>
-    </div>
+    <SectionHeader
+      number="6"
+      title="Laravel Repositories Layer"
+      description="Abstraksi akses data untuk memisahkan query Eloquent dari Controller &amp; Service"
+      bg-class="bg-teal-600 shadow-teal-600/30"
+    />
 
     <InfoBox tone="teal">
       <template #label>⚡ Kapan Menggunakan Repositories Layer?</template>

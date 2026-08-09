@@ -2,17 +2,17 @@
 import CodeBlock from '@/components/CodeBlock.vue'
 import InfoBox from '@/components/InfoBox.vue'
 import DoDontBox from '@/components/DoDontBox.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
 </script>
 
 <template>
   <section class="content-section mb-20 pb-16">
-    <div class="flex items-center space-x-3 mb-8">
-      <div class="w-10 h-10 rounded-xl bg-cyan-600 text-white font-bold flex items-center justify-center text-lg shadow-sm shadow-cyan-600/30">7</div>
-      <div>
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900">Laravel &amp; PHP Reflection API</h2>
-        <p class="text-sm text-slate-500">Mekanisme di balik layar auto-wiring dan inspeksi kelas otomatis pada Laravel</p>
-      </div>
-    </div>
+    <SectionHeader
+      number="7"
+      title="Laravel &amp; PHP Reflection API"
+      description="Mekanisme di balik layar auto-wiring dan inspeksi kelas otomatis pada Laravel"
+      bg-class="bg-cyan-600 shadow-cyan-600/30"
+    />
 
     <InfoBox tone="cyan">
       <template #label>⚡ Apa Itu Reflection di Laravel?</template>

@@ -2,17 +2,17 @@
 import CodeBlock from '@/components/CodeBlock.vue'
 import InfoBox from '@/components/InfoBox.vue'
 import DoDontBox from '@/components/DoDontBox.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
 </script>
 
 <template>
   <section class="content-section mb-20 pb-16">
-    <div class="flex items-center space-x-3 mb-8">
-      <div class="w-10 h-10 rounded-xl bg-teal-600 text-white font-bold flex items-center justify-center text-lg shadow-sm shadow-teal-600/30">15</div>
-      <div>
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900">Laravel Cache Management</h2>
-        <p class="text-sm text-slate-500">Perbandingan driver (Redis vs File vs Database) &amp; referensi fungsi lengkap Facade Cache</p>
-      </div>
-    </div>
+    <SectionHeader
+      number="15"
+      title="Laravel Cache Management"
+      description="Perbandingan driver (Redis vs File vs Database) &amp; referensi fungsi lengkap Facade Cache"
+      bg-class="bg-teal-600 shadow-teal-600/30"
+    />
 
     <InfoBox tone="teal">
       <template #label>⚡ Mengapa Caching Sangat Penting di Laravel?</template>
@@ -100,7 +100,6 @@ use Illuminate\Support\Facades\Cache;
 use App\Models\Product;
 
 <span class="text-slate-500">// Ambil produk populer dari cache selama 1 jam (3600 detik).</span>
-<br>
 <span class="text-slate-500">// Jika cache expired, query database dijalankan otomatis dan disimpan kembali!</span>
 $popularProducts = Cache::remember('products.popular', now()-&gt;addHour(), function () {
     return Product::where('is_featured', true)-&gt;orderBy('sales', 'desc')-&gt;get();
@@ -140,7 +139,6 @@ Cache::tags(['authors', 'posts'])-&gt;put('author.2.posts', $postsData, now()-&g
 $posts = Cache::tags(['authors', 'posts'])-&gt;get('author.1.posts');
 
 <span class="text-slate-500">// 3. Menghapus SELURUH cache yang ber-tag 'authors' sekaligus!</span>
-<br>
 <span class="text-slate-500">// Kunci 'author.1.posts' &amp; 'author.2.posts' otomatis terhapus tanpa membuang cache 'settings'!</span>
 Cache::tags(['authors'])-&gt;flush();</CodeBlock>
       </div>

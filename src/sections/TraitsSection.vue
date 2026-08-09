@@ -2,17 +2,17 @@
 import CodeBlock from '@/components/CodeBlock.vue'
 import InfoBox from '@/components/InfoBox.vue'
 import DoDontBox from '@/components/DoDontBox.vue'
+import SectionHeader from '@/components/SectionHeader.vue'
 </script>
 
 <template>
   <section class="content-section mb-20 pb-16">
-    <div class="flex items-center space-x-3 mb-8">
-      <div class="w-10 h-10 rounded-xl bg-indigo-600 text-white font-bold flex items-center justify-center text-lg shadow-sm shadow-indigo-600/30">2</div>
-      <div>
-        <h2 class="text-2xl font-bold tracking-tight text-slate-900">Laravel Traits (Horizontal Code Reuse)</h2>
-        <p class="text-sm text-slate-500">Mekanisme berbagi kumpulan method antar kelas secara horizontal di PHP</p>
-      </div>
-    </div>
+    <SectionHeader
+      number="2"
+      title="Laravel Traits (Horizontal Code Reuse)"
+      description="Mekanisme berbagi kumpulan method antar kelas secara horizontal di PHP"
+      bg-class="bg-indigo-600 shadow-indigo-600/30"
+    />
 
     <InfoBox tone="indigo">
       <template #label>⚡ Kapan Menggunakan Traits?</template>
