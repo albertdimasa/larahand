@@ -100,6 +100,7 @@ use Illuminate\Support\Facades\Cache;
 use App\Models\Product;
 
 <span class="text-slate-500">// Ambil produk populer dari cache selama 1 jam (3600 detik).</span>
+<br>
 <span class="text-slate-500">// Jika cache expired, query database dijalankan otomatis dan disimpan kembali!</span>
 $popularProducts = Cache::remember('products.popular', now()-&gt;addHour(), function () {
     return Product::where('is_featured', true)-&gt;orderBy('sales', 'desc')-&gt;get();
@@ -139,6 +140,7 @@ Cache::tags(['authors', 'posts'])-&gt;put('author.2.posts', $postsData, now()-&g
 $posts = Cache::tags(['authors', 'posts'])-&gt;get('author.1.posts');
 
 <span class="text-slate-500">// 3. Menghapus SELURUH cache yang ber-tag 'authors' sekaligus!</span>
+<br>
 <span class="text-slate-500">// Kunci 'author.1.posts' &amp; 'author.2.posts' otomatis terhapus tanpa membuang cache 'settings'!</span>
 Cache::tags(['authors'])-&gt;flush();</CodeBlock>
       </div>
